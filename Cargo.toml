@@ -1,0 +1,21 @@
+[package]
+name = "cyberchef_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+# Pour créer une super interface en ligne de commande facilement
+clap = { version = "4.4", features = ["derive"] }
+
+# Pour gérer proprement les erreurs (très important pour tes points !)
+anyhow = "1.0"
+
+# Les outils nécessaires pour tes premières opérations
+base64 = "0.21"
+hex = "0.4"
+urlencoding = "2.1"
+sha2 = "0.10"
+sha1 = "0.10"
+md-5 = "0.10"
+regex = "1.10"
